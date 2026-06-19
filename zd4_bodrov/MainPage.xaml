@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<TabbedPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zd4_bodrov.MainPage"
+            Background="#42AAFF">
+    <TabbedPage.Resources>
+        <ResourceDictionary>
+            <StyleSheet Source="mystyles.css" />
+        </ResourceDictionary>
+    </TabbedPage.Resources>
+
+
+
+
+    <ContentPage Title="Калькулятор Кредитов">
+
+
+        <StackLayout Padding="20" Spacing="10">
+
+            <!--<Label x:Name="header" StyleId="header" Text="Subject"/>
+            <Label Text="MATHEMATICS" StyleClass="english"/>
+            <Label Text="МАТЕМАТИКА" StyleClass="russian"/>
+            <Label Text="LITERATURE" StyleClass="english"/>
+            <Label Text="ЛИТЕРАТУРА" StyleClass="russian"/>
+            <Label Text="ENGLISH LANGUAGE" StyleClass="english"/>
+            <Label Text="АНГДИЙСКИЙ ЯЗЫК" StyleClass="russian"/>-->
+
+            <Label Text="name" x:Name="namepolsovatel" StyleId="header2"/>
+
+            <Label Text="Сумма кредита:" StyleId="header3"/>
+
+            <Entry Placeholder="введите сумму" x:Name="sum"/>
+
+
+
+            <Label Text="Срок (месячев):" StyleId="header4"/>
+
+            <Entry Placeholder="введите срок" x:Name="srok"/>
+
+
+            <Label Text="Вид платежа" StyleId="header5"/>
+
+            <Picker Title="выбирите вид платежа" x:Name="PIKER">
+
+                <Picker.Items>
+                    <x:String>Аннуитетный</x:String>
+                    <x:String>Дифференцированный</x:String>
+                </Picker.Items>
+            </Picker>
+
+
+            <Label Text="процентная ставка" StyleId="header6"/>
+
+            <Slider x:Name="Slider" Minimum="0" Maximum="60" Value="10" ValueChanged="Slider_ValueChanged"/>
+
+            <Label Text="10%" x:Name="LabelSlider" StyleId="header6"/>
+
+            <Button Text="Рассчитать" Clicked="Button_Clicked"  StyleClass="button2"/>
+
+            <Button Text="Static" Clicked="Button_Clicked_2"  StyleClass="button3"/>
+
+            <Label Text="ежемесячный платеж" x:Name="label111" StyleId="header7"/>
+
+            <Label Text="Общая сумма" x:Name="label222" StyleId="header8"/>
+
+            <Label Text="Переплата" x:Name="label333" StyleId="header9"/>
+
+
+
+
+
+        </StackLayout>
+
+    </ContentPage>
+
+
+
+    <ContentPage Title="Курсы валют">
+
+
+        <StackLayout  Padding="20" Spacing="10">
+
+
+            <Grid ColumnDefinitions="*, *" RowDefinitions="Auto, Auto, Auto">
+
+
+                <Label Grid.Row="0" Grid.Column="0" Text="Центробанк РФ:" VerticalOptions="Center" />
+
+                <Label Grid.Row="1" Grid.Column="0" Text="USD 80.000" TextDecorations="Underline" FontAttributes="Bold" Margin="0,10,0,0"/>
+                <Label Grid.Row="2" Grid.Column="0" Text="EUR 86.000" TextDecorations="Underline" FontAttributes="Bold" Margin="0,10,0,0"/>
+
+                <Label Grid.Row="0" Grid.Column="1" Text="Текущая дата:" FontAttributes="Bold" TextDecorations="Underline" />
+                <DatePicker Grid.Row="1" Grid.Column="1" x:Name="picker_date" Format="dd/MM/yyyy" HorizontalOptions="Start" />
+
+            </Grid>
+
+
+        </StackLayout>
+
+    </ContentPage>    
+
+
+
+
+
+</TabbedPage>

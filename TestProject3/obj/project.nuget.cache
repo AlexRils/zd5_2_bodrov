@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "dgSpecHash": "dkFmrFm9QwzoMZ45S+AGvFtQRW/o6fkvzV6za0zIUU0HliN1JlBdJ5MTuueMjFjWFWAJeD+5Ua3jrLWLFR60NA==",
+  "success": false,
+  "projectFilePath": "C:\\zd4_bodrov\\TestProject3\\TestProject3.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\305-4\\.nuget\\packages\\microsoft.codecoverage\\16.5.0\\microsoft.codecoverage.16.5.0.nupkg.sha512",
+    "C:\\Users\\305-4\\.nuget\\packages\\microsoft.net.test.sdk\\16.5.0\\microsoft.net.test.sdk.16.5.0.nupkg.sha512",
+    "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\nunit\\3.12.0\\nunit.3.12.0.nupkg.sha512",
+    "C:\\Users\\305-4\\.nuget\\packages\\nunit3testadapter\\3.16.1\\nunit3testadapter.3.16.1.nupkg.sha512",
+    "C:\\Users\\305-4\\.nuget\\packages\\system.numerics.vectors\\4.5.0\\system.numerics.vectors.4.5.0.nupkg.sha512",
+    "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\xamarin.essentials\\1.6.1\\xamarin.essentials.1.6.1.nupkg.sha512",
+    "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\xamarin.forms\\5.0.0.2012\\xamarin.forms.5.0.0.2012.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1201",
+      "level": "Error",
+      "message": "Проект zd4_bodrov.Android несовместим с net472 (.NETFramework,Version=v4.7.2). Проект zd4_bodrov.Android поддерживает: monoandroid11.0 (MonoAndroid,Version=v11.0)",
+      "libraryId": "zd4_bodrov.Android",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.7.2"
+      ]
+    }
+  ]
+}

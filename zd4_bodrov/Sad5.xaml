@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zd4_bodrov.Sad5"
+             Background="#42AAFF">
+    
+    <ContentPage.Content>
+
+
+        <StackLayout Padding="20" VerticalOptions="Center" HorizontalOptions="Center" Spacing="20">
+
+            <Label Text="Задание: Максимальное значение слайдера"  TextColor="White" FontSize="18"    HorizontalOptions="Center"/>
+
+            <Label x:Name="ResultLabel"  TextColor="White"  FontSize="36"  FontAttributes="Bold"   HorizontalOptions="Center"/>
+
+            <Button Text="Назад" Clicked="Button_Clicked" BackgroundColor="#E63946"  TextColor="White"  CornerRadius="25"/>
+
+        </StackLayout>
+
+    </ContentPage.Content>
+    
+</ContentPage>

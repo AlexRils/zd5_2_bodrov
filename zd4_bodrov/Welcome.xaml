@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zd4_bodrov.Welcome"
+             Background="#42AAFF">
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <StyleSheet Source="mystyles.css" />
+        </ResourceDictionary>
+    </ContentPage.Resources>
+
+
+    <ContentPage.Content>
+        <StackLayout>
+
+            
+            <Label Text="Welcome" HorizontalOptions="Center" Margin="0, 150, 0, 0" StyleId="header"/>
+
+            <Entry Placeholder="UserName" x:Name="username" StyleClass="inputone"/>
+
+            <Entry Placeholder="Password" x:Name="password" IsPassword="True" StyleClass="inputtwo"/>
+
+            <Button Text="Sign in" Clicked="Button_Clicked" StyleClass="button"/>
+             
+
+
+        </StackLayout>
+    </ContentPage.Content>
+    
+</ContentPage>

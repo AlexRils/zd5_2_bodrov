@@ -1,0 +1,72 @@
+﻿label {
+    text-color: #FFFFFF;
+}
+
+stacklayout {
+   
+    horizontal-options: center;
+  
+    width-request: 280;
+}
+
+
+#header {
+    color: #FFFFFF;
+    font-size: 22;
+    font-weight: bold;
+    horizontal-options: center;
+    margin: 150, 0, 25, 0; 
+}
+
+
+entry {
+    background-color: #F1F3F5;
+    text-color: #000000;
+    placeholder-color: #888888;
+    height-request: 45;
+}
+
+
+.inputone {
+    
+    margin: 15, 0, 15, 0;
+}
+
+.inputtwo {
+ 
+    margin: 15, 0, 15, 20;
+}
+
+.button {
+    background-color: #E63946;
+    text-color: #FFFFFF;
+    corner-radius: 4;
+    height-request: 45;
+    font-weight: bold;
+    margin: 15, 0, 15, 0;
+}
+
+
+
+.button2 {
+    background-color: #429ad4;
+    text-color: #ffffff;
+    font-weight: bold;
+    height-request: 50;
+    margin: 15, 0, 15, 0;
+    corner-radius: 25;
+}
+
+
+
+.button3 {
+    background-color: #429ad4;
+    text-color: #ffffff;
+    font-weight: bold;
+    height-request: 50;
+    margin: 15, 0, 15, 0;
+    corner-radius: 25;
+}
+
+
+
